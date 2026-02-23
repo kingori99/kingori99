@@ -1,46 +1,70 @@
-<h2 align="center">Hi there 👋, I'm  Kingori</h2>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=F79A16&center=true&vCenter=true&width=440&lines=Full+Stack+Developer;Open+Source+Contributor;Always+Learning+Something+New" alt="Typing SVG">
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/kingori99">
-    <img src="https://komarev.com/ghpvc/?username=kingori99&color=orange&style=plastic" alt="Profile views">
-  </a>
-  <a href="https://github.com/kingori99?tab=followers">
-    <img src="https://img.shields.io/github/followers/kingori99?label=Followers&style=social" alt="GitHub Followers">
-  </a>
-</p>
+# Hi there, I'm Kingori 👋
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F79A16&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Open+Source+Contributor;Cloud+%26+DevOps+Enthusiast;Always+Learning+Something+New" alt="Typing SVG" />
 
-### 👨‍💻 About Me
+<br/>
 
-- 🌍 Location: Nairobi, Kenya 
-- 💼 Interested in web development, open source, and cloud technologies
-- 🛠 Languages & Tools: Javascript, Typescript, Python, React, Node.js, Docker, Git
-- 🎯 Always eager to learn new things and collaborate on exciting projects!
+<a href="https://github.com/kingori99">
+  <img src="https://komarev.com/ghpvc/?username=kingori99&color=orange&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+</a>
+<a href="https://github.com/kingori99?tab=followers">
+  <img src="https://img.shields.io/github/followers/kingori99?label=Followers&style=for-the-badge&color=orange" alt="GitHub Followers" />
+</a>
+
+</div>
 
 ---
 
-### 🏆 GitHub Stats
+## 👨‍💻 About Me
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kingori99&show_icons=true&theme=radical" alt="kingori99's GitHub Stats" height="165">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kingori99&theme=radical" alt="GitHub Streak" height="165">
-</p>
-
----
-
-### 📫 Contact & Social
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kingori99"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin"></a>
-  <a href="https://twitter.com/"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white"></a>
-</p>
+| | |
+|---|---|
+| 🌍 **Location** | Nairobi, Kenya |
+| 💼 **Focus** | Web Development · Open Source · Cloud Technologies |
+| 🎯 **Goal** | Build impactful software and collaborate on exciting projects |
+| 📬 **Reach me** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kingori99) |
 
 ---
 
+## 🛠️ Tech Stack
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ---
-<p align="center"><i>“Code is like humor. When you have to explain it, it’s bad.” – Cory House</i></p>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=kingori99&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" height="170" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kingori99&theme=radical&hide_border=true" alt="GitHub Streak" height="170" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kingori99&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+
+</div>
+
+---
+
+<div align="center">
+  <i>"Code is like humor. When you have to explain it, it's bad."</i><br/>
+  <b>— Cory House</b>
+</div>
