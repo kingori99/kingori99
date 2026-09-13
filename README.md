@@ -6,10 +6,10 @@
 
 <br/>
 
-<a href="https://github.com/kingori99">
+<a href="https://github.com/crkingori">
   <img src="https://komarev.com/ghpvc/?username=kingori99&color=orange&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 </a>
-<a href="https://github.com/kingori99?tab=followers">
+<a href="https://github.com/crkingori?tab=followers">
   <img src="https://img.shields.io/github/followers/kingori99?label=Followers&style=for-the-badge&color=orange" alt="GitHub Followers" />
 </a>
 
